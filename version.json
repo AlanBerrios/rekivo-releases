@@ -1,0 +1,13 @@
+{
+  "versionCode": 100,
+  "versionName": "7.0.0",
+  "releaseDate": "2026-12-28T04:45:35Z",
+  "changelog": [
+    "Rekivo, hecho de nuevo: más rápido y con todo tu día sin conexión.",
+    "Mascotas, paisajes y jardín renovados.",
+    "Tus tareas, notas, hábitos, ajustes, foto, clave del asistente y navegadores vinculados pasan solos al abrirla."
+  ],
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.0.0/Rekivo-7.0.0.apk",
+  "sha256": "4e0a29470aef1b75a36bd9f9cca78e43fb1b85801c11e2621a3a78388d3f24f8",
+  "sizeBytes": 32388767
+}
