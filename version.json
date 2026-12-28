@@ -1,13 +1,16 @@
 {
-  "versionCode": 100,
-  "versionName": "7.0.0",
-  "releaseDate": "2026-12-28T04:45:35Z",
+  "versionCode": 110,
+  "versionName": "7.1.0",
+  "releaseDate": "2026-12-28T22:19:51Z",
   "changelog": [
-    "Rekivo, hecho de nuevo: más rápido y con todo tu día sin conexión.",
-    "Mascotas, paisajes y jardín renovados.",
-    "Tus tareas, notas, hábitos, ajustes, foto, clave del asistente y navegadores vinculados pasan solos al abrirla."
+    "Tu día se adapta: marca «no voy», «se canceló», «es online», «cambió de hora» o «salgo antes», y mueve traslados y comidas solo por hoy.",
+    "Los traslados pueden seguir a tus clases o trabajo, cada noche puede quedar sin hora fija, y un choque puede quedarse como está.",
+    "Tareas que se repiten, hábitos con días, hora y aviso, y recordatorios de una sola vez que puedes posponer.",
+    "Anotar entiende mucho más: «urgente», «cada 3 días», «en 30 minutos», «mañana no voy a nada más».",
+    "Hoy más compacto y con colores, mes nuevo, barra más ligera, ruedas para elegir la hora y listas más fluidas.",
+    "Copia de seguridad semanal en la carpeta que elijas."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.0.0/Rekivo-7.0.0.apk",
-  "sha256": "4e0a29470aef1b75a36bd9f9cca78e43fb1b85801c11e2621a3a78388d3f24f8",
-  "sizeBytes": 32388767
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.1.0/Rekivo-7.1.0.apk",
+  "sha256": "c7b30f240662c757863f8b4d23775e297d6dbc56639b2b199955064485032507",
+  "sizeBytes": 33871519
 }
