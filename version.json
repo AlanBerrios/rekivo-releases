@@ -1,15 +1,11 @@
 {
-  "versionCode": 111,
-  "versionName": "7.1.1",
-  "releaseDate": "2026-12-29T01:36:56Z",
+  "versionCode": 120,
+  "versionName": "7.1.2",
+  "releaseDate": "2026-12-29T04:29:45Z",
   "changelog": [
-    "Un traslado o una comida que cambias para más tarde ya no se pierde al volver a abrir la app.",
-    "En Calendario, cada bloque del Día queda justo en su hora, aunque haya muchas cosas cortas seguidas.",
-    "Un choque que aceptas deja de avisarse también en la tarjeta de Hoy y en la web.",
-    "Una tarea que vuelve otro día ya no aparece bajo «Hoy».",
-    "Al escribir rápido en el buscador de Tareas ya no se pierden letras."
+    "Hoy se desliza más parejo: la nieve y la mascota esperan a que la página lleve un segundo quieta."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.1.1/Rekivo-7.1.1.apk",
-  "sha256": "f762f801322eb8397efcc208feb35067cf5ed1408666fd6f940eb36aa0f4e9e7",
-  "sizeBytes": 33957487
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.1.2/Rekivo-7.1.2.apk",
+  "sha256": "136e8da3f8c1f417e2da32705d861cfcf47742922e78be6d4b4820790943766f",
+  "sizeBytes": 33956963
 }
