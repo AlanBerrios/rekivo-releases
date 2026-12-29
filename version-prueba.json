@@ -1,0 +1,11 @@
+{
+  "versionCode": 112,
+  "versionName": "7.1.2-prueba.1",
+  "releaseDate": "2026-12-29T03:23:58Z",
+  "changelog": [
+    "Hoy se desliza más parejo: la nieve y la mascota esperan a que la página lleve un segundo quieta."
+  ],
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.1.2-prueba.1/Rekivo-7.1.2-prueba.1.apk",
+  "sha256": "c0d8a119f8831e28d57ddaf5ca7969899ccc96a47e75b9a953374c534a7d650c",
+  "sizeBytes": 33965007
+}
