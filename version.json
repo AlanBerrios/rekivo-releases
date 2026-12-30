@@ -1,8 +1,9 @@
 {
-  "versionCode": 130,
-  "versionName": "7.7.0",
-  "releaseDate": "2026-12-30T03:37:45Z",
+  "versionCode": 131,
+  "versionName": "7.7.1",
+  "releaseDate": "2026-12-30T04:40:21Z",
   "changelog": [
+    "La versión nueva te aparece apenas abres Rekivo, con el botón para descargarla. Ya no hay que buscarla en Ajustes.",
     "Una sola caja en Hoy: escribe o dicta lo que sea. Rekivo guarda, anota lo que ya hiciste, te responde ahí mismo o abre la conversación.",
     "Cuenta lo que hiciste: «tomé 3 vasos y fui al gimnasio» marca tus hábitos y tus metas de una vez.",
     "Metas con avance y fecha, dentro de Hábitos.",
@@ -14,7 +15,7 @@
     "Busca en todo lo que anotaste, y recupera lo borrado durante 30 días en la papelera.",
     "Arreglado: un día sin hábito por descanso o por un aviso de cambio ya no corta la racha."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.7.0/Rekivo-7.7.0.apk",
-  "sha256": "4f1873619208d06bc0bc7ff22fb6b975bf775bd448119d01cb353a56a0588431",
-  "sizeBytes": 36294367
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.7.1/Rekivo-7.7.1.apk",
+  "sha256": "07fdebd4f2c39e539c364f221ad926576d3d076a94ec6fdca25103ac7a5144b7",
+  "sizeBytes": 36227887
 }
