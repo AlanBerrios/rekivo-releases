@@ -1,25 +1,22 @@
 {
-  "versionCode": 133,
-  "versionName": "7.8.0",
-  "releaseDate": "2026-12-31T05:33:17Z",
+  "versionCode": 134,
+  "versionName": "7.8.1",
+  "releaseDate": "2026-12-31T19:57:49Z",
   "changelog": [
+    "La versión nueva te aparece cada vez que abres Rekivo, hasta que la instales.",
+    "Se fue la notificación fija de la conexión con la web. Los cambios se revisan en silencio cada 15 minutos y al abrir la app; si los quieres al instante, lo activas al vincular.",
+    "Tu noche: dile «todavía no me duermo», «me voy a dormir ahora» o «¿a qué hora me tengo que dormir?» y Rekivo mueve solo esta noche. Tu rutina queda igual.",
+    "«Ordena mi día luego de ciberseguridad» ordena el día de verdad, desde esa hora. Ya no crea una tarea.",
+    "Siempre puedes organizar el día desde Hoy, también de madrugada.",
+    "Lo que preparas la noche antes ya tiene sus horas cuando abres Hoy.",
+    "Las clases canceladas se pueden ocultar de tu día.",
+    "Arreglado: un saludo ya no vuelve a proponer cambios viejos, y «hoy no haré nada» se conversa en vez de volverse una tarea.",
+    "La web de Rekivo tiene dirección nueva: rekivo.vercel.app. Si ya vinculaste un navegador, sigue funcionando igual.",
     "Iconos propios en vez de emojis, en la app, en los widgets y en la web. Son de una línea y toman el color de cada cosa.",
     "¿Los prefieres de otra forma? En Apariencia eliges Color, que cambia de noche, Dulce, en tonos pastel, o Tinta, como un dibujo japonés.",
-    "La web se puso al día: Hoy con tu paisaje y tu mascota, tus metas, filtros en las tareas y cada hábito con su color.",
-    "Las mascotas cobraron vida: pestañean, saludan, celebran, respiran al dormir y escriben. Con «reducir movimiento» se quedan quietas.",
-    "La versión nueva te aparece apenas abres Rekivo, con el botón para descargarla. Ya no hay que buscarla en Ajustes.",
-    "Una sola caja en Hoy: escribe o dicta lo que sea. Rekivo guarda, anota lo que ya hiciste, te responde ahí mismo o abre la conversación.",
-    "Cuenta lo que hiciste: «tomé 3 vasos y fui al gimnasio» marca tus hábitos y tus metas de una vez.",
-    "Metas con avance y fecha, dentro de Hábitos.",
-    "Lo principal del día: elige la tarea que más importa y queda arriba en Hoy.",
-    "Día suave: en un día difícil deja solo lo esencial y mueve el resto. No corta tus rachas.",
-    "Foco: un bloque de trabajo con su descanso, para una sola tarea.",
-    "«Dejar»: cuenta los días sin algo. Una recaída no borra tu mejor marca.",
-    "Ánimo, sueño y tres preguntas de la semana, si quieres usarlos. El sueño viene apagado.",
-    "Busca en todo lo que anotaste, y recupera lo borrado durante 30 días en la papelera.",
-    "Arreglado: un día sin hábito por descanso o por un aviso de cambio ya no corta la racha."
+    "La web se puso al día: Hoy con tu paisaje y tu mascota, tus metas, filtros en las tareas y cada hábito con su color."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.8.0/Rekivo-7.8.0.apk",
-  "sha256": "84e82c55dec06e00c1de87e897596f449f7a72c293ffac55dfb85ffb0899cf6a",
-  "sizeBytes": 42448741
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.8.1/Rekivo-7.8.1.apk",
+  "sha256": "f4e34b2fc24b178c1ab9bbae7efe9868cfc2ef78a37a1ec2cbc8d1e8a61a8d08",
+  "sizeBytes": 42611317
 }
