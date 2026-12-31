@@ -1,8 +1,11 @@
 {
-  "versionCode": 132,
-  "versionName": "7.7.2",
-  "releaseDate": "2026-12-31T02:57:37Z",
+  "versionCode": 133,
+  "versionName": "7.8.0",
+  "releaseDate": "2026-12-31T05:33:17Z",
   "changelog": [
+    "Iconos propios en vez de emojis, en la app, en los widgets y en la web. Son de una línea y toman el color de cada cosa.",
+    "¿Los prefieres de otra forma? En Apariencia eliges Color, que cambia de noche, Dulce, en tonos pastel, o Tinta, como un dibujo japonés.",
+    "La web se puso al día: Hoy con tu paisaje y tu mascota, tus metas, filtros en las tareas y cada hábito con su color.",
     "Las mascotas cobraron vida: pestañean, saludan, celebran, respiran al dormir y escriben. Con «reducir movimiento» se quedan quietas.",
     "La versión nueva te aparece apenas abres Rekivo, con el botón para descargarla. Ya no hay que buscarla en Ajustes.",
     "Una sola caja en Hoy: escribe o dicta lo que sea. Rekivo guarda, anota lo que ya hiciste, te responde ahí mismo o abre la conversación.",
@@ -16,7 +19,7 @@
     "Busca en todo lo que anotaste, y recupera lo borrado durante 30 días en la papelera.",
     "Arreglado: un día sin hábito por descanso o por un aviso de cambio ya no corta la racha."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.7.2/Rekivo-7.7.2.apk",
-  "sha256": "66c9a36f9786b404a8617b9777d0d024021f9a511947c0da47840cb0e523490c",
-  "sizeBytes": 40299165
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.8.0/Rekivo-7.8.0.apk",
+  "sha256": "84e82c55dec06e00c1de87e897596f449f7a72c293ffac55dfb85ffb0899cf6a",
+  "sizeBytes": 42448741
 }
