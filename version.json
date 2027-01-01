@@ -1,22 +1,18 @@
 {
-  "versionCode": 134,
-  "versionName": "7.8.1",
-  "releaseDate": "2026-12-31T19:57:49Z",
+  "versionCode": 135,
+  "versionName": "7.9.0",
+  "releaseDate": "2027-01-01T00:37:38Z",
   "changelog": [
-    "La versión nueva te aparece cada vez que abres Rekivo, hasta que la instales.",
-    "Se fue la notificación fija de la conexión con la web. Los cambios se revisan en silencio cada 15 minutos y al abrir la app; si los quieres al instante, lo activas al vincular.",
-    "Tu noche: dile «todavía no me duermo», «me voy a dormir ahora» o «¿a qué hora me tengo que dormir?» y Rekivo mueve solo esta noche. Tu rutina queda igual.",
-    "«Ordena mi día luego de ciberseguridad» ordena el día de verdad, desde esa hora. Ya no crea una tarea.",
-    "Siempre puedes organizar el día desde Hoy, también de madrugada.",
-    "Lo que preparas la noche antes ya tiene sus horas cuando abres Hoy.",
-    "Las clases canceladas se pueden ocultar de tu día.",
-    "Arreglado: un saludo ya no vuelve a proponer cambios viejos, y «hoy no haré nada» se conversa en vez de volverse una tarea.",
-    "La web de Rekivo tiene dirección nueva: rekivo.vercel.app. Si ya vinculaste un navegador, sigue funcionando igual.",
-    "Iconos propios en vez de emojis, en la app, en los widgets y en la web. Son de una línea y toman el color de cada cosa.",
-    "¿Los prefieres de otra forma? En Apariencia eliges Color, que cambia de noche, Dulce, en tonos pastel, o Tinta, como un dibujo japonés.",
-    "La web se puso al día: Hoy con tu paisaje y tu mascota, tus metas, filtros en las tareas y cada hábito con su color."
+    "Todo a mano: «Más» ahora es un panel a la izquierda. Ábrelo con el botón de arriba o deslizando desde Hoy.",
+    "Tu mascota tiene su propia pantalla: tócala en Hoy o en la barra. Ahí están su ropero, su compañía y sus ajustes.",
+    "El jardín va aparte y se ve entero, con tus plantas y el camino de lo que viene. Crece un día por cada día en que completas una tarea o un hábito.",
+    "El almanaque japonés también tiene su pantalla, con una rueda del año que giras con el dedo.",
+    "Las mascotas se mueven con más suavidad.",
+    "Los fondos Ondas, Cuaderno y Papel ya tienen dibujo. Antes solo se veía un color.",
+    "En Hoy, notas, rutinas, recordatorios y metas son tarjetas que se ven, y la barra del día toma el color de tus tareas.",
+    "La web en el teléfono ahora se ve como la app."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.8.1/Rekivo-7.8.1.apk",
-  "sha256": "f4e34b2fc24b178c1ab9bbae7efe9868cfc2ef78a37a1ec2cbc8d1e8a61a8d08",
-  "sizeBytes": 42611317
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.9.0/Rekivo-7.9.0.apk",
+  "sha256": "53645de21fa237c60d5911734807453663205fdf73d9015cadb79824ea05f65c",
+  "sizeBytes": 44940715
 }
