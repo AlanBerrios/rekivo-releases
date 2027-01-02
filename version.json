@@ -1,18 +1,14 @@
 {
-  "versionCode": 136,
-  "versionName": "9.0.0",
-  "releaseDate": "2027-01-02T02:15:35Z",
+  "versionCode": 137,
+  "versionName": "9.0.1",
+  "releaseDate": "2027-01-02T05:16:11Z",
   "changelog": [
-    "Tu mascota responde ordenado: títulos, negritas, listas y tarjetas que puedes tocar.",
-    "Hace al tiro lo que le pides, con «Deshacer» a mano. Para borrar o cambiar mucho, pregunta antes. En sus ajustes puedes pedirle que pregunte siempre.",
-    "Puede cambiar casi todo: tareas, eventos, hábitos, metas, rutinas, notas, recordatorios y ajustes. Si algo no se puede, hace el resto y te lo dice.",
-    "Recuerda lo que le cuentas de ti. Lo ves y lo borras en sus ajustes.",
-    "El mes y la semana muestran tus sellos: en trazo si hiciste algo, llenos si cerraste el día.",
-    "Los eventos repetidos al importar el mismo calendario se unen con un toque.",
-    "Logros, hábitos, notas y «Tu ritmo» se ven más claros, y marcar algo como hecho se siente mejor.",
-    "La web también estrena todo esto en la conversación y el calendario."
+    "La burbuja de tu mascota se lee entera y sus botones ya no se cortan.",
+    "La tarjeta de la tarea en curso ocupa menos: el título y los botones se acomodan al ancho de tu teléfono.",
+    "También en foco, cruces de horario, llegadas y papelera: botones lado a lado cuando caben, y nunca cortados.",
+    "Las frases como «4 días seguidos» o «1 h 30 min» ya no se parten entre dos líneas."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v9.0.0/Rekivo-9.0.0.apk",
-  "sha256": "86bd57881edab9e0c87c514d5c9503583a8043160a0ad70a4043e171552e468c",
-  "sizeBytes": 46575399
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v9.0.1/Rekivo-9.0.1.apk",
+  "sha256": "2d82cefc21f219c6eb131baa545b753e4724e7fb681941ec80c07dc88e5dbe6a",
+  "sizeBytes": 46575739
 }
