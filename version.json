@@ -1,14 +1,17 @@
 {
-  "versionCode": 137,
-  "versionName": "9.0.1",
-  "releaseDate": "2027-01-02T05:16:11Z",
+  "versionCode": 138,
+  "versionName": "9.0.2",
+  "releaseDate": "2027-01-02T16:19:19Z",
   "changelog": [
-    "La burbuja de tu mascota se lee entera y sus botones ya no se cortan.",
-    "La tarjeta de la tarea en curso ocupa menos: el título y los botones se acomodan al ancho de tu teléfono.",
-    "También en foco, cruces de horario, llegadas y papelera: botones lado a lado cuando caben, y nunca cortados.",
-    "Las frases como «4 días seguidos» o «1 h 30 min» ya no se parten entre dos líneas."
+    "Tu asistente cambia tu rutina para siempre: dile «los fines de semana almuerzo a las 13:30» y el resto de la semana queda igual.",
+    "Cuéntale tu día en un mensaje largo, aunque venga desordenado: anota cada cosa y te lo ordena, también desde la hora que le digas.",
+    "Cambia una clase solo un día, solo los martes o desde una fecha; y muchas a la vez: «no hay clases del 4 al 15».",
+    "«Voy 40 minutos atrasado, corre todo», «libre del 10 al 20», «sin gimnasio hasta noviembre», «borra las tareas que ya hice».",
+    "Eventos semana por medio y avisos con los minutos que pidas.",
+    "«Deshaz eso» en el chat devuelve el último cambio.",
+    "En Hoy, lo que escribes para cambiar tu agenda ya no se guarda como tarea: lo resuelve tu asistente."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v9.0.1/Rekivo-9.0.1.apk",
-  "sha256": "2d82cefc21f219c6eb131baa545b753e4724e7fb681941ec80c07dc88e5dbe6a",
-  "sizeBytes": 46575739
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v9.0.2/Rekivo-9.0.2.apk",
+  "sha256": "128a7a232545f32bd32b445cc35afbb3e131559c1b52030e7d3f98d529b86be4",
+  "sizeBytes": 46979755
 }
