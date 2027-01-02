@@ -1,18 +1,18 @@
 {
-  "versionCode": 135,
-  "versionName": "7.9.0",
-  "releaseDate": "2027-01-01T00:37:38Z",
+  "versionCode": 136,
+  "versionName": "9.0.0",
+  "releaseDate": "2027-01-02T02:15:35Z",
   "changelog": [
-    "Todo a mano: «Más» ahora es un panel a la izquierda. Ábrelo con el botón de arriba o deslizando desde Hoy.",
-    "Tu mascota tiene su propia pantalla: tócala en Hoy o en la barra. Ahí están su ropero, su compañía y sus ajustes.",
-    "El jardín va aparte y se ve entero, con tus plantas y el camino de lo que viene. Crece un día por cada día en que completas una tarea o un hábito.",
-    "El almanaque japonés también tiene su pantalla, con una rueda del año que giras con el dedo.",
-    "Las mascotas se mueven con más suavidad.",
-    "Los fondos Ondas, Cuaderno y Papel ya tienen dibujo. Antes solo se veía un color.",
-    "En Hoy, notas, rutinas, recordatorios y metas son tarjetas que se ven, y la barra del día toma el color de tus tareas.",
-    "La web en el teléfono ahora se ve como la app."
+    "Tu mascota responde ordenado: títulos, negritas, listas y tarjetas que puedes tocar.",
+    "Hace al tiro lo que le pides, con «Deshacer» a mano. Para borrar o cambiar mucho, pregunta antes. En sus ajustes puedes pedirle que pregunte siempre.",
+    "Puede cambiar casi todo: tareas, eventos, hábitos, metas, rutinas, notas, recordatorios y ajustes. Si algo no se puede, hace el resto y te lo dice.",
+    "Recuerda lo que le cuentas de ti. Lo ves y lo borras en sus ajustes.",
+    "El mes y la semana muestran tus sellos: en trazo si hiciste algo, llenos si cerraste el día.",
+    "Los eventos repetidos al importar el mismo calendario se unen con un toque.",
+    "Logros, hábitos, notas y «Tu ritmo» se ven más claros, y marcar algo como hecho se siente mejor.",
+    "La web también estrena todo esto en la conversación y el calendario."
   ],
-  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v7.9.0/Rekivo-7.9.0.apk",
-  "sha256": "53645de21fa237c60d5911734807453663205fdf73d9015cadb79824ea05f65c",
-  "sizeBytes": 44940715
+  "apkUrl": "https://github.com/AlanBerrios/rekivo-releases/releases/download/v9.0.0/Rekivo-9.0.0.apk",
+  "sha256": "86bd57881edab9e0c87c514d5c9503583a8043160a0ad70a4043e171552e468c",
+  "sizeBytes": 46575399
 }
